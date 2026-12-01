@@ -1,0 +1,176 @@
+/* Product-wide finishing layer. Keep all page-specific layouts and interactions intact. */
+.app-shell {
+  --font-ui: Inter, "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --module-blue: #3478df;
+  --module-teal: #0c8f9a;
+  --module-violet: #8060c8;
+  --module-green: #418665;
+  --module-amber: #b67b32;
+  font-family: var(--font-ui);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+.app-shell[data-theme="light"] {
+  --page-bg: #f1f5f9;
+  --surface-1: #fff;
+  --surface-2: #f7f9fc;
+  --surface-3: #edf2f7;
+  --text-primary: #10233d;
+  --text-body: #34465c;
+  --text-support: #53677e;
+  --text-muted: #63768a;
+  --text-accent: #087987;
+  --text-link: #155f9c;
+  --border-subtle: #dce4ed;
+  --control-bg: #fff;
+  --placeholder: #64788d;
+  --badge-bg: #edf3f7;
+  --badge-text: #38556c;
+  --active-nav-bg: #e6f1f7;
+  --active-nav-text: #123b5d;
+  --focus-ring: #0b8393;
+  --shadow-card: 0 12px 34px #17324b0d;
+}
+.app-shell[data-theme="dark"] {
+  --page-bg: #0b1422;
+  --surface-1: #131f31;
+  --surface-2: #19283d;
+  --surface-3: #20334b;
+  --text-primary: #f2f6fc;
+  --text-body: #d4deea;
+  --text-support: #b4c2d1;
+  --text-muted: #9eafc1;
+  --text-accent: #72d0d5;
+  --text-link: #83c8f1;
+  --border-subtle: #314158;
+  --control-bg: #101b2b;
+  --placeholder: #aab9c8;
+  --badge-bg: #23364b;
+  --badge-text: #c0e3eb;
+  --active-nav-bg: #1d3a4d;
+  --active-nav-text: #eefaff;
+  --focus-ring: #76d1d7;
+  --shadow-card: 0 14px 36px #0209153b;
+}
+.main-area,.content,.page-content { color: var(--text-body); background: var(--page-bg); }
+.nexus-sidebar .nav-item { font-size: 15px !important; }
+.app-shell[data-current-page="Explore"] { --nav-page-accent: #3b82f6; }
+.app-shell[data-current-page="Campus map"] { --nav-page-accent: #22d3ee; }
+.app-shell[data-current-page="Directory"],.app-shell[data-current-page="Faculty finder"] { --nav-page-accent: #fb923c; }
+.app-shell[data-current-page="Indoor wayfinding"] { --nav-page-accent: #a78bfa; }
+.app-shell[data-current-page="AI assistant"] { --nav-page-accent: #c084fc; }
+.app-shell[data-current-page="Facility finder"] { --nav-page-accent: #34d399; }
+.app-shell .nexus-sidebar .nav-item.active { border-color: color-mix(in srgb,var(--nav-page-accent,#22d3ee) 42%,#1b2b40); background: linear-gradient(90deg,color-mix(in srgb,var(--nav-page-accent,#22d3ee) 17%,#101a30),#14233a 86%); box-shadow: inset 3px 0 var(--nav-page-accent,#22d3ee); }
+.app-shell .nexus-sidebar .nav-item.active .nav-icon { color: var(--nav-page-accent,#22d3ee); }
+.page-content[data-page="Explore"] { --page-accent: #3b82f6; }
+.app-shell[data-theme="light"] .page-content[data-page="Explore"] { --page-accent: #245fbd; }
+.page-content[data-page="Campus map"] { --page-accent: #22d3ee; }
+.app-shell[data-theme="light"] .page-content[data-page="Campus map"] { --page-accent: #087987; }
+.page-content[data-page="Directory"] { --page-accent: #fb923c; }
+.app-shell[data-theme="light"] .page-content[data-page="Directory"] { --page-accent: #a55716; }
+.page-content[data-page="Indoor wayfinding"] { --page-accent: #a78bfa; }
+.app-shell[data-theme="light"] .page-content[data-page="Indoor wayfinding"] { --page-accent: #6841b4; }
+.page-content[data-page="AI assistant"] { --page-accent: #c084fc; }
+.app-shell[data-theme="light"] .page-content[data-page="AI assistant"] { --page-accent: #8140b5; }
+.page-content[data-page="Facility finder"] { --page-accent: #34d399; }
+.app-shell[data-theme="light"] .page-content[data-page="Facility finder"] { --page-accent: #16774d; }
+.page-content[data-page="Faculty finder"] { --page-accent: #fb923c; }
+.app-shell[data-theme="light"] .page-content[data-page="Faculty finder"] { --page-accent: #a55716; }
+.content { scroll-behavior: smooth; }
+.page-content { font-family: var(--font-ui); font-size: 16px; line-height: 1.55; }
+.page-content .welcome-row h1 { max-width: 920px; margin-block: 16px 12px; color: var(--text-primary); font-size: clamp(34px,3vw,44px); line-height: 1.12; letter-spacing: -.045em; font-weight: 760; }
+.page-content .welcome-row h1 em { color: var(--page-accent, #3679cc); font-style: normal; }
+.page-content .welcome-row .intro { max-width: 840px; color: var(--text-body); font-size: 17px; line-height: 1.65; }
+.page-content .eyebrow,.page-content .section-kicker { color: var(--page-accent, var(--text-support)); font-size: 12px; line-height: 1.4; letter-spacing: .13em; }
+.page-content h2 { font-size: 23px; line-height: 1.28; letter-spacing: -.025em; }
+.page-content :is(p,li) { line-height: 1.62; }
+.page-content :is(input,select,textarea,button) { font-family: var(--font-ui); }
+.page-content :is(input,select,textarea) { font-size: 15px; }
+.page-content input::placeholder,.page-content textarea::placeholder { color: var(--placeholder); opacity: 1; }
+.page-content :is(.panel-heading h2,.welcome-journeys h2,.discovery-trail h2,.block-summary-panel h2,.floor-view-header h2,.map-sidebar-heading h2,.assistant-page-head b) { font-size: 23px; line-height: 1.28; }
+.page-content :is(.welcome-journeys,.discovery-trail,.block-overview-layout,.block-explorer,.map-panel,.discover-panel,.illustrated-map-panel,.map-sidebar-section,.directory-results,.detail-card,.facility-toolbar,.facility-result,.faculty-card,.faculty-search-panel,.assistant-page,.floor-list,.nearest-finder) { border-color: var(--border-subtle); box-shadow: var(--shadow-card); }
+.page-content :is(.welcome-journeys,.discovery-trail,.block-summary-panel,.map-sidebar-section,.facility-toolbar,.assistant-page) { border-radius: 16px; }
+.page-content :is(.place-card,.known-area-row,.journey-options button,.trail-steps button,.block-floor-choices>button,.suggestions button,.filter,.secondary-action,.route-button) { transition: transform .16s ease,background-color .16s ease,border-color .16s ease,box-shadow .16s ease,color .16s ease; }
+.page-content :is(.place-card,.journey-options button,.trail-steps button,.block-floor-choices>button,.suggestions button):hover { transform: translateY(-1px); }
+.page-content :is(button,a,select,input) { -webkit-tap-highlight-color: transparent; }
+.page-content :is(.place-info b,.facility-result h3,.faculty-card h2,.detail-card h2,.floor-room-detail b,.block-floor-choices>button) { font-family: var(--font-ui); }
+.page-content .place-card { color: var(--text-body); background: var(--surface-2); border-color: var(--border-subtle); }
+.page-content .place-card .place-info b { color: var(--text-primary); font-size: 15px; line-height: 1.35; }
+.page-content .place-card .place-info span { color: var(--text-support); font-size: 14px; line-height: 1.4; }
+.page-content .place-card .place-icon { color: var(--text-accent); background: var(--surface-3); }
+.page-content .place-card .verified-badge { color: var(--badge-text); background: var(--badge-bg); }
+
+/* Each discovery area gets a restrained module cue while sharing the same surfaces. */
+.welcome-journeys { border-top: 3px solid #5c84d6; }
+.map-panel,.illustrated-map-panel,.block-map-panel { border-top: 3px solid var(--module-teal); }
+.directory-results { border-top: 3px solid var(--module-blue); }
+.facility-toolbar,.facility-result { border-top-color: color-mix(in srgb,var(--module-green) 45%,var(--border-subtle)); }
+.faculty-card { border-top: 3px solid color-mix(in srgb,var(--module-violet) 64%,white); }
+.assistant-page { border-top: 3px solid var(--module-violet); }
+.assistant-page-head { background: linear-gradient(105deg,color-mix(in srgb,var(--module-violet) 13%,var(--surface-1)),var(--surface-1) 70%); }
+.page-content .assistant-logo,.page-content .faculty-avatar { box-shadow: 0 8px 20px #5140921c; }
+.page-content .route-button { color: #f8fbff; background: var(--page-accent, #3478df); border-color: var(--page-accent, #3478df); box-shadow: 0 5px 14px color-mix(in srgb,var(--page-accent, #3478df) 24%,transparent); }
+.page-content .route-button:hover { transform: translateY(-1px); box-shadow: 0 8px 20px #146d9e2b; }
+.app-shell[data-theme="dark"] .page-content .route-button { background: color-mix(in srgb,var(--page-accent, #3478df) 56%,#101a30); border-color: color-mix(in srgb,var(--page-accent, #3478df) 65%,#101a30); }
+.page-content .facility-category-icon { border-radius: 13px; }
+.page-content .demo-notice { border-radius: 12px; }
+
+/* Indoor plan graphics stay on a light technical-paper canvas in both app themes. */
+.floor-plan-frame { overflow: hidden; border: 1px solid #cfdbd5; border-radius: 16px; background: #f4f7f3; box-shadow: 0 12px 30px #18302612; }
+.floor-plan-frame > svg { min-height: 450px; }
+.floor-plan-frame > svg > g > rect:first-child { fill: #f1f5ef; }
+.floor-plan-frame .floor-plan-outline { fill: #e7eee7; stroke: #81998c; stroke-width: 4; filter: drop-shadow(0 8px 10px #15342c1c); }
+.floor-plan-frame .floor-corridor { stroke: #cadfd7; stroke-width: 54; }
+.floor-plan-frame .floor-corridor-label { fill: #386e68; stroke: #e9f3ec; stroke-width: 6px; font-size: 13px; letter-spacing: 1.2px; }
+.floor-plan-frame .floor-room polygon { fill: #fffdfa; stroke: #7b918a; stroke-width: 2.4; filter: drop-shadow(0 2px 3px #243c3212); }
+.floor-plan-frame .floor-room.category-laboratory polygon { fill: #eaf2fb; stroke: #829bb5; }
+.floor-plan-frame .floor-room.category-seminar polygon { fill: #fff7e9; stroke: #b99a69; }
+.floor-plan-frame .floor-room.category-washroom polygon { fill: #e9f5f7; stroke: #77a8b1; }
+.floor-plan-frame .floor-room.category-staircase polygon,.floor-plan-frame .floor-room.category-lift polygon { fill: #f3eee3; stroke: #a89069; }
+.floor-plan-frame .floor-room.category-library polygon { fill: #f2eef9; stroke: #9587b2; }
+.floor-plan-frame .floor-room.selected polygon { fill: #d7f3ef; stroke: #07858b; stroke-width: 5; filter: drop-shadow(0 3px 8px #0e747744); }
+.floor-plan-frame .floor-room:hover polygon,.floor-plan-frame .floor-room:focus-visible polygon { fill: #e4f7f3; stroke: #168d91; }
+.floor-plan-frame .floor-room text { fill: #1d3842; font-family: var(--font-ui); font-weight: 700; paint-order: stroke; stroke: #fffefa; stroke-width: 2px; stroke-linejoin: round; }
+.floor-plan-frame .floor-map-controls { top: 14px; right: 14px; border-radius: 11px; }
+.floor-plan-frame .floor-map-controls button { width: 42px; height: 42px; }
+.floor-plan-frame .floor-plan-provenance { inset: auto auto 13px 13px; padding: 7px 10px; border: 1px solid #c8d7d2; border-radius: 8px; color: #536d71; background: #fffffff0; font-size: 11px; font-weight: 750; letter-spacing: .04em; }
+.floor-plan-key { gap: 16px; padding: 4px 2px; font-size: 14px; }
+.floor-plan-key i { width: 18px; height: 14px; border-radius: 4px; }
+.floor-plan-key small { font-size: 13px; }
+.floor-room-detail { border-radius: 13px; background: linear-gradient(100deg,color-mix(in srgb,var(--text-accent) 5%,var(--surface-1)),var(--surface-1) 50%); }
+.indoor-floor-tabs button { min-height: 62px; border-radius: 12px; }
+.indoor-floor-tabs b { font-size: 16px; }
+.indoor-floor-tabs small { font-size: 13px; }
+.block-explorer { border-radius: 17px; }
+.block-explorer-controls { border-radius: 13px; }
+.blocks-map-wrap { border-color: var(--border-subtle); border-radius: 15px; box-shadow: inset 0 1px #ffffff8c; }
+.blocks-map { min-height: 420px; }
+.campus-block-body { filter: drop-shadow(0 5px 8px #1a344018); }
+.campus-block-shape.selected .campus-block-body { stroke-width: 4; }
+
+/* Support text is readable in a room-size classroom or on a projector. */
+.page-content :is(.place-info span,.results-title,.faculty-designation,.faculty-specialization,.faculty-office small,.facility-location-label,.facility-actions>small,.profile-fields span,.faculty-profile-details dt,.faculty-profile-details dd,.privacy-note,.empty-state p,.floor-plan-provenance,.route-steps li,.assistant-note,.known-area-row small,.floor-room-detail small,.floor-plan-key) { font-size: max(14px,1em); }
+.page-content :is(.place-info span,.faculty-designation,.faculty-specialization,.facility-location-label,.empty-state p,.floor-room-detail p,.assistant-note) { line-height: 1.55; }
+.page-content .route-fields label span { font-size: 12px; }
+.page-content .filter,.page-content .category-select,.page-content .route-actions button,.page-content .indoor-toolbar label,.page-content .facility-toolbar label { font-size: 14px; }
+.page-content .verified-badge,.page-content .faculty-department-chip,.page-content .demo-identity-tag { font-size: 12px; }
+.page-content :is(.floor-plan-pending,.floor-plan-pending p) { font-size: 15px; }
+
+@media (min-width: 1100px) {
+  .page-content .workspace-grid { gap: 24px; }
+  .page-content .block-overview-layout { gap: 24px; }
+  .page-content .campus-explorer-layout { gap: 22px; }
+}
+@media (max-width: 760px) {
+  .page-content .welcome-row h1 { font-size: clamp(32px,8vw,39px); }
+  .page-content .welcome-row .intro { font-size: 16px; }
+  .blocks-map { min-height: 330px; }
+  .floor-plan-frame > svg { min-height: 300px; }
+  .indoor-floor-tabs { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .page-content :is(.facility-result,.faculty-card) { box-shadow: 0 8px 22px #17324b0b; }
+  .page-content .explore-satellite-panel { grid-column: 1/-1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .content { scroll-behavior: auto; }
+  .page-content *, .page-content *::before, .page-content *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

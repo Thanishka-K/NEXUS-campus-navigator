@@ -1,0 +1,1571 @@
+{
+  "schemaVersion": "1.4.0",
+  "campusBlocks": [
+    {
+      "id": "cmrit-block-a",
+      "code": "A",
+      "name": "Block A",
+      "description": "The MCA Department is reported in Block A. Floor distribution and rooms have not been surveyed.",
+      "floorCount": null,
+      "floors": [],
+      "departments": [
+        "MCA"
+      ],
+      "knownAreas": [
+        {
+          "name": "MCA Department",
+          "category": "Department",
+          "details": "Department is reported in Block A; floor, rooms and internal position are pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team; confirm with campus survey."
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team; no floor plan or map position surveyed.",
+      "mapFootprint": [
+        {
+          "space": "SCHEMATIC",
+          "x": 100,
+          "y": 105
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 280,
+          "y": 105
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 280,
+          "y": 225
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 100,
+          "y": 225
+        }
+      ],
+      "labelPosition": {
+        "space": "SCHEMATIC",
+        "x": 190,
+        "y": 165
+      }
+    },
+    {
+      "id": "cmrit-block-b",
+      "code": "B",
+      "name": "Block B",
+      "description": "Basic Sciences Block. Four floors are reported; only the listed uses below are known so far.",
+      "floorCount": 4,
+      "floors": [
+        {
+          "id": "block-b-ground",
+          "label": "Ground Floor",
+          "level": 0,
+          "knownUses": [
+            "Principal's cabin",
+            "Management cabin"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team; room positions are pending survey."
+        },
+        {
+          "id": "block-b-first",
+          "label": "First Floor",
+          "level": 1,
+          "knownUses": [
+            "AIML student area / classrooms"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team; exact room distribution is pending survey."
+        },
+        {
+          "id": "block-b-second",
+          "label": "Second Floor",
+          "level": 2,
+          "knownUses": [
+            "Laboratories",
+            "Library"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team; exact room distribution is pending survey."
+        },
+        {
+          "id": "block-b-unconfirmed-floor",
+          "label": "Unassigned floor (one of 4 reported floors) · official label pending",
+          "level": null,
+          "knownUses": [],
+          "verification": "UNVERIFIED",
+          "source": "A fourth floor is reported; its official label and use are not yet verified."
+        }
+      ],
+      "departments": [
+        "AIML"
+      ],
+      "knownAreas": [
+        {
+          "name": "Principal's cabin",
+          "category": "Administration",
+          "floorId": "block-b-ground",
+          "details": "Reported on the ground floor; exact room and position pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "Management cabin",
+          "category": "Administration",
+          "floorId": "block-b-ground",
+          "details": "Reported on the ground floor; exact room and position pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "Lift",
+          "category": "Lift",
+          "details": "A lift is reported in this block; floor access, position and accessibility attributes require verification.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "Staircase",
+          "category": "Staircase",
+          "details": "A staircase is reported in this block; floor connections and position require verification.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "AIML student area / classrooms",
+          "category": "Academic",
+          "floorId": "block-b-first",
+          "details": "Reported on the first floor; exact classrooms and positions pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "Laboratories",
+          "category": "Laboratory",
+          "floorId": "block-b-second",
+          "details": "Laboratories are reported on the second floor; departmental assignments and positions pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "Library",
+          "category": "Library",
+          "floorId": "block-b-second",
+          "details": "Library is reported on the second floor; exact room and position pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team; floor and facility locations require verification.",
+      "mapFootprint": [
+        {
+          "space": "SCHEMATIC",
+          "x": 360,
+          "y": 85
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 590,
+          "y": 85
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 590,
+          "y": 245
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 360,
+          "y": 245
+        }
+      ],
+      "labelPosition": {
+        "space": "SCHEMATIC",
+        "x": 475,
+        "y": 155
+      }
+    },
+    {
+      "id": "cmrit-block-c",
+      "code": "C",
+      "name": "Block C",
+      "description": "Five floor layouts transcribed from the supplied Block C floor-board photos. Room labels follow the boards; the digital geometry is schematic and requires on-site verification.",
+      "floorCount": 5,
+      "floors": [
+        {
+          "id": "block-c-floor-1",
+          "label": "1st Floor · EEE",
+          "level": 1,
+          "knownUses": [
+            "EEE lecture halls · AEC/EC and DCM/TTM labs"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Floor-board information transcribed from a user-provided photo; map is schematic and pending on-site verification."
+        },
+        {
+          "id": "block-c-floor-2",
+          "label": "2nd Floor · ISE",
+          "level": 2,
+          "knownUses": [
+            "ISE lecture halls · labs L-208–L-213"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Floor-board information transcribed from a user-provided photo; map is schematic and pending on-site verification."
+        },
+        {
+          "id": "block-c-floor-3",
+          "label": "3rd Floor · ECE",
+          "level": 3,
+          "knownUses": [
+            "ECE lecture halls · labs L-301–L-308"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Floor-board information transcribed from a user-provided photo; map is schematic and pending on-site verification."
+        },
+        {
+          "id": "block-c-floor-4",
+          "label": "4th Floor · Department layout",
+          "level": 4,
+          "knownUses": [
+            "Lecture halls · labs LAB-408–LAB-413"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Floor-board information transcribed from a user-provided photo; map is schematic and pending on-site verification."
+        },
+        {
+          "id": "block-c-floor-5",
+          "label": "5th Floor · CSE",
+          "level": 5,
+          "knownUses": [
+            "CSE lecture halls · labs L-501–L-506"
+          ],
+          "verification": "UNVERIFIED",
+          "source": "Floor-board information transcribed from a user-provided photo; map is schematic and pending on-site verification."
+        }
+      ],
+      "departments": [
+        "AIML",
+        "AIDS",
+        "ECE",
+        "CSE"
+      ],
+      "knownAreas": [
+        {
+          "name": "Departmental laboratories",
+          "category": "Laboratory",
+          "details": "Laboratories serving second-, third- and fourth-year students are reported in this block. Department-to-floor assignments are not yet known.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        },
+        {
+          "name": "Third-year classrooms",
+          "category": "Academic",
+          "details": "Third-year classrooms are reported in this block, organized by department. Floor and room assignments are pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "source": "Floor-board photos supplied by the project team on 2026-12-01; room boundaries and connections require on-site verification.",
+      "mapFootprint": [
+        {
+          "space": "SCHEMATIC",
+          "x": 660,
+          "y": 85
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 900,
+          "y": 85
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 900,
+          "y": 245
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 660,
+          "y": 245
+        }
+      ],
+      "labelPosition": {
+        "space": "SCHEMATIC",
+        "x": 780,
+        "y": 155
+      }
+    },
+    {
+      "id": "cmrit-block-d",
+      "code": "D",
+      "name": "Block D",
+      "description": "Second-year classrooms are reported in Block D and are organized by department. Floor and room assignments remain pending survey.",
+      "floorCount": null,
+      "floors": [],
+      "departments": [],
+      "knownAreas": [
+        {
+          "name": "Second-year classrooms",
+          "category": "Academic",
+          "details": "Classrooms are reported in Block D and grouped by department. Department, floor and room assignments are pending survey.",
+          "verification": "UNVERIFIED",
+          "source": "Initial campus structure supplied by the project team."
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team; floor count and map position require survey.",
+      "mapFootprint": [
+        {
+          "space": "SCHEMATIC",
+          "x": 350,
+          "y": 345
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 600,
+          "y": 345
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 600,
+          "y": 515
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 350,
+          "y": 515
+        }
+      ],
+      "labelPosition": {
+        "space": "SCHEMATIC",
+        "x": 475,
+        "y": 425
+      }
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-mca",
+      "name": "MCA",
+      "knownBlockIds": [
+        "cmrit-block-a"
+      ],
+      "notes": "Block A is reported to house MCA; floor and office/classroom locations are unknown.",
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team."
+    },
+    {
+      "id": "dept-aiml",
+      "name": "AIML",
+      "knownBlockIds": [
+        "cmrit-block-b",
+        "cmrit-block-c"
+      ],
+      "notes": "AIML student area/classrooms are reported on Block B's first floor; Block C also has AIML departmental areas. Specific room assignments are pending survey.",
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team."
+    },
+    {
+      "id": "dept-aids",
+      "name": "AIDS",
+      "knownBlockIds": [
+        "cmrit-block-c"
+      ],
+      "notes": "Departmental areas are reported in Block C; floor and room assignments are pending survey.",
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team."
+    },
+    {
+      "id": "dept-ece",
+      "name": "ECE",
+      "knownBlockIds": [
+        "cmrit-block-c"
+      ],
+      "notes": "Departmental areas are reported in Block C; floor and room assignments are pending survey.",
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team."
+    },
+    {
+      "id": "dept-cse",
+      "name": "CSE",
+      "knownBlockIds": [
+        "cmrit-block-c"
+      ],
+      "notes": "Departmental areas are reported in Block C; floor and room assignments are pending survey.",
+      "verification": "UNVERIFIED",
+      "source": "Initial campus structure supplied by the project team."
+    }
+  ],
+  "faculty": [
+    {
+      "id": "demo-faculty-revathi",
+      "name": "Dr. Revathi",
+      "departmentId": "dept-aiml",
+      "designation": "Associate Professor · fictional demo",
+      "specialization": "Illustrative subject: machine learning and responsible AI",
+      "buildingId": "cmrit-block-b",
+      "floorId": "block-b-first",
+      "officeLabel": "Staff room / office placeholder",
+      "officeDetails": "The department area is reported on Block B's First Floor. This fictional office/staff-room label is illustrative only; no room or position is known.",
+      "profileDetails": "Fictional demonstration profile for testing faculty search, profile presentation and directory filters. This is not an actual CMRIT employee.",
+      "demoIdentity": true,
+      "verification": "DEMONSTRATION",
+      "source": "Fictional profile created solely for the CMRIT NEXUS demonstration."
+    },
+    {
+      "id": "demo-faculty-kesavamoorthy",
+      "name": "Prof. Kesavamoorthy",
+      "departmentId": "dept-cse",
+      "designation": "Professor · fictional demo",
+      "specialization": "Illustrative subject: software systems and algorithms",
+      "buildingId": "cmrit-block-c",
+      "officeLabel": "Staff room / office placeholder",
+      "officeDetails": "CSE is associated with Block C in the project dataset. The floor, staff room and office position are unknown.",
+      "profileDetails": "Fictional demonstration profile for testing faculty search, profile presentation and directory filters. This is not an actual CMRIT employee.",
+      "demoIdentity": true,
+      "verification": "DEMONSTRATION",
+      "source": "Fictional profile created solely for the CMRIT NEXUS demonstration."
+    },
+    {
+      "id": "demo-faculty-meera-nair",
+      "name": "Dr. Meera Nair",
+      "departmentId": "dept-ece",
+      "designation": "Assistant Professor · fictional demo",
+      "specialization": "Illustrative subject: embedded systems and signal processing",
+      "buildingId": "cmrit-block-c",
+      "officeLabel": "Staff room / office placeholder",
+      "officeDetails": "ECE is associated with Block C in the project dataset. The floor, staff room and office position are unknown.",
+      "profileDetails": "Fictional demonstration profile for testing faculty search, profile presentation and directory filters. This is not an actual CMRIT employee.",
+      "demoIdentity": true,
+      "verification": "DEMONSTRATION",
+      "source": "Fictional profile created solely for the CMRIT NEXUS demonstration."
+    },
+    {
+      "id": "demo-faculty-uma-raju",
+      "name": "Dr. Uma Raju",
+      "departmentId": "dept-aids",
+      "designation": "Associate Professor · fictional demo",
+      "specialization": "Illustrative subject: data science and applied analytics",
+      "buildingId": "cmrit-block-c",
+      "officeLabel": "Staff room / office placeholder",
+      "officeDetails": "AIDS is associated with Block C in the project dataset. The floor, staff room and office position are unknown.",
+      "profileDetails": "Fictional demonstration profile for testing faculty search, profile presentation and directory filters. This is not an actual CMRIT employee.",
+      "demoIdentity": true,
+      "verification": "DEMONSTRATION",
+      "source": "Fictional profile created solely for the CMRIT NEXUS demonstration."
+    }
+  ],
+  "facilities": [
+    {
+      "id": "demo-facility-washrooms",
+      "name": "Washrooms",
+      "category": "Washroom",
+      "description": "Illustrative directory placeholder. Presence, floor, access and exact point must be confirmed during campus survey.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-water",
+      "name": "Drinking-water points",
+      "category": "Drinking water",
+      "description": "Illustrative directory placeholder. Number, availability, floor and exact points must be confirmed during campus survey.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-physics-1",
+      "name": "Physics Laboratory 1",
+      "category": "Laboratory",
+      "description": "Illustrative laboratory listing only. Existence, department assignment and room location require survey verification.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-physics-2",
+      "name": "Physics Laboratory 2",
+      "category": "Laboratory",
+      "description": "Illustrative laboratory listing only. Existence, department assignment and room location require survey verification.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-chemistry-1",
+      "name": "Chemistry Laboratory 1",
+      "category": "Laboratory",
+      "description": "Illustrative laboratory listing only. Existence, department assignment and room location require survey verification.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-chemistry-2",
+      "name": "Chemistry Laboratory 2",
+      "category": "Laboratory",
+      "description": "Illustrative laboratory listing only. Existence, department assignment and room location require survey verification.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-first-aid",
+      "name": "First-aid point",
+      "category": "First aid",
+      "description": "Illustrative directory placeholder. Confirm the point, responsible office and operating information before use.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-fire-extinguishers",
+      "name": "Fire extinguishers",
+      "category": "Emergency",
+      "description": "Illustrative directory placeholder. This is not an emergency inventory; locations and service status require verification.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-emergency-exits",
+      "name": "Emergency exits",
+      "category": "Emergency",
+      "description": "Illustrative directory placeholder. Do not rely on this entry for emergency egress; routes require official verification.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    },
+    {
+      "id": "demo-facility-lobby",
+      "name": "Lobby",
+      "category": "Lobby",
+      "description": "Illustrative directory placeholder. Building and exact position require campus survey.",
+      "locationLabel": "Building and floor pending campus survey",
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable facility placeholder; not a verified campus record."
+    }
+  ],
+  "floorPlans": [],
+  "map": {
+    "coordinateSpace": "SCHEMATIC",
+    "verification": "DEMONSTRATION",
+    "source": "Illustrative project site plan; no CMRIT survey or geographic data is represented.",
+    "width": 1000,
+    "height": 700,
+    "accessPoints": [
+      {
+        "nodeId": "n-entry",
+        "name": "Main entrance",
+        "kind": "ENTRANCE"
+      },
+      {
+        "nodeId": "n-gate",
+        "name": "Campus gate / exit",
+        "kind": "EXIT"
+      }
+    ],
+    "buildings": [
+      {
+        "buildingId": "demo-main",
+        "style": "ACADEMIC",
+        "labelPosition": {
+          "space": "SCHEMATIC",
+          "x": 500,
+          "y": 305
+        },
+        "footprint": [
+          {
+            "space": "SCHEMATIC",
+            "x": 330,
+            "y": 175
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 430,
+            "y": 155
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 625,
+            "y": 165
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 675,
+            "y": 215
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 660,
+            "y": 420
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 610,
+            "y": 455
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 365,
+            "y": 445
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 320,
+            "y": 395
+          }
+        ]
+      },
+      {
+        "buildingId": "demo-library",
+        "style": "LEARNING",
+        "labelPosition": {
+          "space": "SCHEMATIC",
+          "x": 800,
+          "y": 175
+        },
+        "footprint": [
+          {
+            "space": "SCHEMATIC",
+            "x": 725,
+            "y": 100
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 850,
+            "y": 100
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 875,
+            "y": 125
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 875,
+            "y": 225
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 850,
+            "y": 250
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 725,
+            "y": 245
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 705,
+            "y": 220
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 705,
+            "y": 125
+          }
+        ]
+      },
+      {
+        "buildingId": "demo-hub",
+        "style": "FACILITY",
+        "labelPosition": {
+          "space": "SCHEMATIC",
+          "x": 800,
+          "y": 480
+        },
+        "footprint": [
+          {
+            "space": "SCHEMATIC",
+            "x": 720,
+            "y": 415
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 855,
+            "y": 410
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 880,
+            "y": 435
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 880,
+            "y": 525
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 855,
+            "y": 550
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 730,
+            "y": 545
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 705,
+            "y": 520
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 705,
+            "y": 440
+          }
+        ]
+      }
+    ],
+    "landscapeAreas": [
+      {
+        "id": "demo-north-lawn",
+        "name": "North lawn",
+        "kind": "LAWN",
+        "shape": [
+          {
+            "space": "SCHEMATIC",
+            "x": 35,
+            "y": 70
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 270,
+            "y": 70
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 285,
+            "y": 195
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 190,
+            "y": 215
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 60,
+            "y": 190
+          }
+        ]
+      },
+      {
+        "id": "demo-quad",
+        "name": "Central garden",
+        "kind": "GARDEN",
+        "shape": [
+          {
+            "space": "SCHEMATIC",
+            "x": 90,
+            "y": 405
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 285,
+            "y": 400
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 300,
+            "y": 520
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 255,
+            "y": 570
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 100,
+            "y": 560
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 65,
+            "y": 510
+          }
+        ]
+      },
+      {
+        "id": "demo-east-green",
+        "name": "East garden",
+        "kind": "GARDEN",
+        "shape": [
+          {
+            "space": "SCHEMATIC",
+            "x": 700,
+            "y": 280
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 920,
+            "y": 280
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 950,
+            "y": 355
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 890,
+            "y": 385
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 720,
+            "y": 365
+          }
+        ]
+      },
+      {
+        "id": "demo-south-lawn",
+        "name": "South lawn",
+        "kind": "LAWN",
+        "shape": [
+          {
+            "space": "SCHEMATIC",
+            "x": 315,
+            "y": 515
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 660,
+            "y": 520
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 665,
+            "y": 650
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 570,
+            "y": 670
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 330,
+            "y": 655
+          }
+        ]
+      },
+      {
+        "id": "demo-entry-plaza",
+        "name": "Entry forecourt",
+        "kind": "PLAZA",
+        "shape": [
+          {
+            "space": "SCHEMATIC",
+            "x": 195,
+            "y": 270
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 325,
+            "y": 260
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 330,
+            "y": 350
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 260,
+            "y": 380
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 190,
+            "y": 340
+          }
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "id": "demo-north-drive",
+        "name": "Illustrative campus drive",
+        "geometry": [
+          {
+            "space": "SCHEMATIC",
+            "x": 20,
+            "y": 45
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 260,
+            "y": 35
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 560,
+            "y": 42
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 940,
+            "y": 50
+          }
+        ]
+      },
+      {
+        "id": "demo-south-drive",
+        "name": "Illustrative campus drive",
+        "geometry": [
+          {
+            "space": "SCHEMATIC",
+            "x": 25,
+            "y": 625
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 285,
+            "y": 610
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 690,
+            "y": 620
+          },
+          {
+            "space": "SCHEMATIC",
+            "x": 955,
+            "y": 605
+          }
+        ]
+      }
+    ]
+  },
+  "buildings": [
+    {
+      "id": "demo-main",
+      "name": "Main Academic Block",
+      "description": "Illustrative teaching and department spaces for the demo route.",
+      "floorIds": [
+        "demo-main-g",
+        "demo-main-1"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable project demonstration seed; not a surveyed CMRIT record."
+    },
+    {
+      "id": "demo-library",
+      "name": "Learning Commons",
+      "description": "Illustrative campus library destination.",
+      "floorIds": [
+        "demo-library-g"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable project demonstration seed; not a surveyed CMRIT record."
+    },
+    {
+      "id": "demo-hub",
+      "name": "Campus Hub",
+      "description": "Illustrative shared student facility.",
+      "floorIds": [
+        "demo-hub-g"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Replaceable project demonstration seed; not a surveyed CMRIT record."
+    }
+  ],
+  "floors": [
+    {
+      "id": "demo-main-g",
+      "buildingId": "demo-main",
+      "level": 0,
+      "name": "Ground floor",
+      "width": 800,
+      "height": 500,
+      "locationIds": [
+        "demo-entry",
+        "demo-junction",
+        "demo-lift",
+        "demo-stairs"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative floor coordinates only."
+    },
+    {
+      "id": "demo-main-1",
+      "buildingId": "demo-main",
+      "level": 1,
+      "name": "First floor",
+      "width": 800,
+      "height": 500,
+      "locationIds": [
+        "demo-aiml",
+        "demo-lab"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative floor coordinates only."
+    },
+    {
+      "id": "demo-library-g",
+      "buildingId": "demo-library",
+      "level": 0,
+      "name": "Ground floor",
+      "width": 800,
+      "height": 500,
+      "locationIds": [
+        "demo-library-room"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative floor coordinates only."
+    },
+    {
+      "id": "demo-hub-g",
+      "buildingId": "demo-hub",
+      "level": 0,
+      "name": "Ground floor",
+      "width": 800,
+      "height": 500,
+      "locationIds": [
+        "demo-canteen"
+      ],
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative floor coordinates only."
+    }
+  ],
+  "locations": [
+    {
+      "id": "demo-gate",
+      "name": "Campus gate / exit",
+      "category": "Other",
+      "description": "Illustrative campus edge and route exit.",
+      "nodeId": "n-gate",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 80,
+        "y": 320
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic position, not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Gate access has not been surveyed."
+      }
+    },
+    {
+      "id": "demo-entry",
+      "name": "Main entrance",
+      "category": "Other",
+      "description": "Starting point for the demonstration route.",
+      "buildingId": "demo-main",
+      "floorId": "demo-main-g",
+      "nodeId": "n-entry",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 250,
+        "y": 320
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic view coordinates, not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Access conditions have not been surveyed."
+      }
+    },
+    {
+      "id": "demo-junction",
+      "name": "Central corridor",
+      "category": "Other",
+      "description": "Illustrative corridor junction connecting the entrance and vertical circulation.",
+      "buildingId": "demo-main",
+      "floorId": "demo-main-g",
+      "nodeId": "n-junction",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 400,
+        "y": 320
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic view coordinates, not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Path conditions have not been surveyed."
+      }
+    },
+    {
+      "id": "demo-lift",
+      "name": "Lift connector",
+      "category": "Other",
+      "description": "Illustrative lift connection between floors.",
+      "buildingId": "demo-main",
+      "floorId": "demo-main-g",
+      "nodeId": "n-lift-g",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 505,
+        "y": 250
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic view coordinates, not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Lift operation and accessibility have not been verified."
+      }
+    },
+    {
+      "id": "demo-stairs",
+      "name": "Stair connector",
+      "category": "Other",
+      "description": "Illustrative stairs between floors.",
+      "buildingId": "demo-main",
+      "floorId": "demo-main-g",
+      "nodeId": "n-stairs-g",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 505,
+        "y": 390
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic view coordinates, not geographic.",
+      "accessibility": {
+        "stepFree": false,
+        "notes": "Stair edge in demonstration graph."
+      }
+    },
+    {
+      "id": "demo-aiml",
+      "name": "AI & Machine Learning Department",
+      "category": "Department",
+      "description": "Demonstration department destination on the first floor.",
+      "buildingId": "demo-main",
+      "floorId": "demo-main-1",
+      "nodeId": "n-aiml",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 640,
+        "y": 250
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic view coordinates, not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Access has not been surveyed."
+      }
+    },
+    {
+      "id": "demo-lab",
+      "name": "Innovation Lab",
+      "category": "Laboratory",
+      "description": "Illustrative teaching laboratory.",
+      "buildingId": "demo-main",
+      "floorId": "demo-main-1",
+      "nodeId": "n-lab",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 640,
+        "y": 390
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; schematic view coordinates, not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Access has not been surveyed."
+      }
+    },
+    {
+      "id": "demo-library-room",
+      "name": "Library",
+      "category": "Library",
+      "description": "Demonstration library destination.",
+      "buildingId": "demo-library",
+      "floorId": "demo-library-g",
+      "nodeId": "n-library",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 790,
+        "y": 180
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; position is not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Access has not been surveyed."
+      }
+    },
+    {
+      "id": "demo-canteen",
+      "name": "Canteen",
+      "category": "Dining",
+      "description": "Demonstration dining destination.",
+      "buildingId": "demo-hub",
+      "floorId": "demo-hub-g",
+      "nodeId": "n-canteen",
+      "position": {
+        "space": "SCHEMATIC",
+        "x": 790,
+        "y": 480
+      },
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative project data; position is not geographic.",
+      "accessibility": {
+        "stepFree": null,
+        "notes": "Access has not been surveyed."
+      }
+    }
+  ],
+  "pathways": [
+    {
+      "id": "p-gate-entry",
+      "from": "n-gate",
+      "to": "n-entry",
+      "meters": 45,
+      "type": "OUTDOOR",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative route geometry only.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 80,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 125,
+          "y": 316
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 165,
+          "y": 325
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 205,
+          "y": 317
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 250,
+          "y": 320
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    },
+    {
+      "id": "p-entry-junction",
+      "from": "n-entry",
+      "to": "n-junction",
+      "meters": 32,
+      "type": "CORRIDOR",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative route geometry only.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 250,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 285,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 320,
+          "y": 310
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 355,
+          "y": 315
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 400,
+          "y": 320
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    },
+    {
+      "id": "p-junction-lift",
+      "from": "n-junction",
+      "to": "n-lift-g",
+      "meters": 18,
+      "type": "CORRIDOR",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative route geometry only.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 400,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 425,
+          "y": 310
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 445,
+          "y": 290
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 470,
+          "y": 270
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 505,
+          "y": 250
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    },
+    {
+      "id": "p-lift-floor",
+      "from": "n-lift-g",
+      "to": "n-aiml",
+      "meters": 14,
+      "type": "LIFT",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative floor transition; lift not surveyed.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 505,
+          "y": 250
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 535,
+          "y": 246
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 565,
+          "y": 254
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 600,
+          "y": 247
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 640,
+          "y": 250
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    },
+    {
+      "id": "p-junction-stairs",
+      "from": "n-junction",
+      "to": "n-stairs-g",
+      "meters": 17,
+      "type": "CORRIDOR",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative route geometry only.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 400,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 430,
+          "y": 330
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 455,
+          "y": 350
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 480,
+          "y": 375
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 505,
+          "y": 390
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    },
+    {
+      "id": "p-stairs-floor",
+      "from": "n-stairs-g",
+      "to": "n-lab",
+      "meters": 20,
+      "type": "STAIRS",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative floor transition.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 505,
+          "y": 390
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 540,
+          "y": 385
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 570,
+          "y": 395
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 605,
+          "y": 385
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 640,
+          "y": 390
+        }
+      ],
+      "accessibility": {
+        "stepFree": false
+      }
+    },
+    {
+      "id": "p-junction-library",
+      "from": "n-junction",
+      "to": "n-library",
+      "meters": 95,
+      "type": "OUTDOOR",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative route geometry only; no geographic position implied.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 400,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 460,
+          "y": 325
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 520,
+          "y": 315
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 590,
+          "y": 325
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 655,
+          "y": 310
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 700,
+          "y": 275
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 740,
+          "y": 230
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 790,
+          "y": 180
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    },
+    {
+      "id": "p-junction-canteen",
+      "from": "n-junction",
+      "to": "n-canteen",
+      "meters": 70,
+      "type": "OUTDOOR",
+      "availability": "OPEN",
+      "verification": "DEMONSTRATION",
+      "source": "Illustrative route geometry only; no geographic position implied.",
+      "geometry": [
+        {
+          "space": "SCHEMATIC",
+          "x": 400,
+          "y": 320
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 445,
+          "y": 345
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 500,
+          "y": 375
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 560,
+          "y": 415
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 620,
+          "y": 445
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 680,
+          "y": 465
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 735,
+          "y": 475
+        },
+        {
+          "space": "SCHEMATIC",
+          "x": 790,
+          "y": 480
+        }
+      ],
+      "accessibility": {
+        "stepFree": null
+      }
+    }
+  ]
+}

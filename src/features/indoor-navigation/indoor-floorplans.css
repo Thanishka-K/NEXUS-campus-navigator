@@ -1,0 +1,66 @@
+.indoor-floor-tabs { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px; margin: 0 0 16px; }
+.indoor-floor-tabs button { display: grid; gap: 4px; min-width: 0; min-height: 54px; padding: 8px 10px; border: 1px solid var(--border-subtle); border-radius: 9px; color: var(--text-body); background: var(--surface-2); text-align: left; transition: background-color .16s ease,border-color .16s ease,transform .16s ease; }
+.indoor-floor-tabs button:hover { border-color: var(--text-accent); transform: translateY(-1px); }
+.indoor-floor-tabs button.active { color: var(--active-nav-text); background: var(--active-nav-bg); border-color: var(--text-accent); box-shadow: inset 3px 0 var(--text-accent); }
+.indoor-floor-tabs b { font: 750 15px/1.2 Manrope,'DM Sans',sans-serif; }
+.indoor-floor-tabs small { overflow: hidden; color: var(--text-support); font-size: 12px; line-height: 1.25; text-overflow: ellipsis; white-space: nowrap; }
+.indoor-floor-tabs button.active small { color: var(--active-nav-text); }
+.sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+.floor-plan-experience { display: grid; gap: 9px; }
+.floor-plan-tools { display: flex; align-items: center; gap: 8px; }
+.floor-room-search { flex: 1; min-width: 100px; }
+.floor-category-filter { flex: 0 1 190px; min-width: 110px; }
+.floor-room-search input,.floor-category-filter select { width: 100%; min-height: 38px; padding: 0 11px; border: 1px solid var(--border-subtle); border-radius: 8px; color: var(--text-body); background: var(--control-bg); font: inherit; font-size: 14px; }
+.floor-room-count { flex: 0 0 auto; color: var(--text-support); font-size: 12px; }
+.floor-plan-frame { border-color: var(--border-subtle); background: var(--surface-2); }
+.floor-plan-frame > svg { height: auto; min-height: 0; max-height: none; aspect-ratio: 1000 / 640; touch-action: none; cursor: grab; }
+.floor-plan-frame > svg:active { cursor: grabbing; }
+.floor-map-controls { position: absolute; z-index: 2; top: 10px; right: 10px; display: grid; overflow: hidden; border: 1px solid var(--border-subtle); border-radius: 8px; background: var(--surface-1); box-shadow: 0 4px 14px #152b381f; }
+.floor-map-controls button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-bottom: 1px solid var(--border-subtle); color: var(--text-body); background: var(--surface-1); }
+.floor-map-controls button:hover { color: var(--text-accent); background: var(--surface-2); }
+.floor-map-controls button:last-child { border-bottom: 0; }
+.floor-map-controls svg { width: 15px; height: 15px; min-height: 0; }
+.floor-plan-outline { fill: #edf1ed; stroke: #9aaba3; stroke-width: 5; filter: drop-shadow(0 7px 7px #19382c16); }
+.floor-corridor { fill: none; stroke: #dce7df; stroke-width: 48; stroke-linecap: round; stroke-linejoin: round; }
+.floor-corridor-label { fill: #6e8979; font: 700 10px 'DM Sans',sans-serif; letter-spacing: 1px; text-anchor: middle; paint-order: stroke; stroke: #edf4ee; stroke-width: 4px; }
+.floor-room polygon { fill: #fff; stroke: #879a91; stroke-width: 2.5; cursor: pointer; transition: fill .16s ease,stroke .16s ease,opacity .16s ease; }
+.floor-room:hover polygon,.floor-room:focus-visible polygon { fill: #eef8f6; stroke: #398b91; stroke-width: 4; outline: none; }
+.floor-room.selected polygon { fill: #dff2f1; stroke: #168b98; stroke-width: 5; filter: drop-shadow(0 2px 4px #155b5b2b); }
+.floor-room.filtered-out { opacity: .18; pointer-events: none; }
+.floor-room text { fill: #344c46; font-family: 'DM Sans',sans-serif; font-weight: 650; line-height: 1.2; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.floor-room.category-laboratory polygon { fill: #f2f7fb; }
+.floor-room.category-seminar polygon { fill: #fff; }
+.floor-room.category-washroom polygon { fill: #f2f7f7; }
+.floor-room.category-staircase polygon,.floor-room.category-lift polygon { fill: #f2f0e9; }
+.floor-room.category-library polygon { fill: #f5f2e9; }
+.floor-room.selected.category-laboratory polygon,.floor-room.selected.category-seminar polygon,.floor-room.selected.category-washroom polygon,.floor-room.selected.category-staircase polygon,.floor-room.selected.category-lift polygon,.floor-room.selected.category-library polygon { fill: #dff2f1; }
+.floor-plan-provenance { color: var(--text-support); background: var(--surface-1); font-size: 12px; }
+.floor-plan-key { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; color: var(--text-support); font-size: 12px; }
+.floor-plan-key span { display: inline-flex; align-items: center; gap: 6px; }
+.floor-plan-key i { display: inline-block; width: 15px; height: 12px; border: 1px solid #8da098; border-radius: 3px; background: #fff; }
+.floor-plan-key .floor-key-corridor { height: 5px; border: 0; border-radius: 6px; background: #cbd9cf; }
+.floor-plan-key small { flex-basis: 100%; color: var(--text-support); font-size: 12px; }
+.floor-room-detail { display: grid; gap: 5px; padding: 14px 16px; border: 1px solid var(--border-subtle); border-left: 3px solid var(--text-accent); border-radius: 9px; color: var(--text-body); background: var(--surface-1); }
+.floor-room-detail b { color: var(--text-primary); font: 750 18px/1.3 Manrope,'DM Sans',sans-serif; }
+.floor-room-detail p { margin: 0; color: var(--text-body); font-size: 14px; line-height: 1.5; }
+.floor-room-detail small { color: var(--text-support); font-size: 12px; line-height: 1.45; }
+.app-shell.theme-dark .floor-plan-frame { background: #e9efeb; }
+.app-shell.theme-dark .floor-plan-provenance { color: var(--text-support); background: var(--surface-1); }
+@media (max-width: 700px) {
+  .indoor-floor-tabs { gap: 5px; }
+  .indoor-floor-tabs button { min-height: 49px; padding: 7px 6px; }
+  .indoor-floor-tabs b { font-size: 13px; }
+  .indoor-floor-tabs small { font-size: 10px; }
+  .floor-plan-tools { flex-wrap: wrap; }
+  .floor-room-search { flex-basis: 100%; }
+  .floor-room-count { margin-left: auto; }
+  .floor-plan-frame > svg { min-height: 0; }
+}
+@media (max-width: 900px) {
+  .block-explorer.has-floor-layout-tabs { grid-template-columns: minmax(0,1fr); }
+  .block-explorer.has-floor-layout-tabs .block-explorer-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; }
+  .block-explorer.has-floor-layout-tabs .block-description,.block-explorer.has-floor-layout-tabs .data-source,.block-explorer.has-floor-layout-tabs .department-tags { grid-column: 1/-1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .indoor-floor-tabs button,.floor-room polygon { transition: none; }
+}

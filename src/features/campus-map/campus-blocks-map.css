@@ -1,0 +1,24 @@
+.blocks-map-wrap { width: 100%; overflow: hidden; border: 1px solid #dfe8e9; border-radius: 12px; background: #f3f7f6; }
+.blocks-map { display: block; width: 100%; min-height: 350px; }
+.blocks-illustrative-greenery,.block-tree { pointer-events: none; }
+.block-tree-shadow { fill: #31413a; opacity: .15; }
+.block-tree-back { fill: #829f82; stroke: #6b896f; stroke-width: 1.3; }
+.block-tree-crown { fill: #91ae8d; stroke: #6e9477; stroke-width: 1.4; }
+.block-tree-front { fill: #789c7c; stroke: #64866e; stroke-width: 1.2; }
+.block-tree-highlight { fill: #c5d6a8; opacity: .92; }
+.block-tree.tone-1 .block-tree-crown { fill: #a2b88b; stroke: #849c72; }
+.block-tree.tone-1 .block-tree-front { fill: #84a378; stroke: #718f69; }
+.block-tree.tone-2 .block-tree-crown { fill: #829f91; stroke: #678779; }
+.block-tree.tone-2 .block-tree-front { fill: #6f927f; stroke: #5f806e; }
+.blocks-map-kicker { font: 700 12px Manrope, sans-serif; letter-spacing: 2px; fill: #657a87; }
+.blocks-map-subtitle { font: 14px 'DM Sans', sans-serif; fill: #6e7e89; }
+.campus-block-shape { cursor: pointer; outline: none; }
+.campus-block-shadow { fill: #1b30421a; transform: translateY(8px); }
+.campus-block-body { fill: #fff; stroke: #90a8ad; stroke-width: 3; transition: fill .2s, stroke .2s, filter .2s; }
+.campus-block-shape:hover .campus-block-body,.campus-block-shape:focus .campus-block-body { fill: #f1fbfc; stroke: #3b9cac; }
+.campus-block-shape.selected .campus-block-body { fill: #e6f6f7; stroke: #138b9b; stroke-width: 5; filter: drop-shadow(0 4px 7px #207b8030); }
+.campus-block-code { fill: #193349; font: 800 38px Manrope, sans-serif; text-anchor: middle; }
+.campus-block-name { fill: #2a4657; font: 700 16px Manrope, sans-serif; text-anchor: middle; }
+.campus-block-use { fill: #6e8992; font: 600 9px 'DM Sans', sans-serif; letter-spacing: .8px; text-anchor: middle; }
+.blocks-map-warning { fill: #788b8b; font: 700 10px 'DM Sans', sans-serif; letter-spacing: 1px; }
+@media (max-width: 700px) { .blocks-map { min-height: 260px; } .campus-block-name { font-size: 13px; } }

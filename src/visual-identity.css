@@ -1,0 +1,180 @@
+/* CMRIT NEXUS visual foundation: a single typographic voice and cartographic palette. */
+.app-shell {
+  --font-ui: "DM Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --brand-accent: #0b8589;
+  --brand-accent-strong: #086c74;
+  --brand-accent-soft: #e4f4f2;
+  --page-bg: #f1f5f5;
+  --surface-1: #ffffff;
+  --surface-2: #f7faf9;
+  --surface-3: #eaf1f0;
+  --text-primary: #142d3d;
+  --text-body: #354c5a;
+  --text-support: #586d78;
+  --text-muted: #687c85;
+  --text-accent: #08777d;
+  --text-link: #116e83;
+  --border-subtle: #d9e4e2;
+  --control-bg: #ffffff;
+  --placeholder: #687c85;
+  --badge-bg: #e9f3f1;
+  --badge-text: #355f60;
+  --active-nav-bg: #173747;
+  --active-nav-text: #f0fbfb;
+  --focus-ring: #128f94;
+  --shadow-card: 0 12px 32px #173c4a0d;
+  --page-accent: var(--brand-accent-strong);
+  --nav-page-accent: #59c8c4;
+  font-family: var(--font-ui);
+  color: var(--text-body);
+  background-color: var(--page-bg);
+  background-image:
+    radial-gradient(ellipse at 96% 0%, #42aaa40d, transparent 34%),
+    repeating-radial-gradient(ellipse at 101% -8%, transparent 0 34px, #347f7b0a 35px 36px, transparent 37px 68px);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* The previous layers mixed Inter, Manrope and DM Sans at component level. */
+.app-shell :not(svg):not(svg *) { font-family: var(--font-ui) !important; }
+.app-shell[data-theme="light"] {
+  --page-bg: #f1f5f5;
+  --surface-1: #ffffff;
+  --surface-2: #f7faf9;
+  --surface-3: #eaf1f0;
+  --text-primary: #142d3d;
+  --text-body: #354c5a;
+  --text-support: #586d78;
+  --text-muted: #687c85;
+  --text-accent: #08777d;
+  --text-link: #116e83;
+  --border-subtle: #d9e4e2;
+  --control-bg: #ffffff;
+  --placeholder: #687c85;
+  --badge-bg: #e9f3f1;
+  --badge-text: #355f60;
+  --active-nav-bg: #173747;
+  --active-nav-text: #f0fbfb;
+  --focus-ring: #128f94;
+  --shadow-card: 0 12px 32px #173c4a0d;
+}
+.app-shell[data-theme="dark"] {
+  --page-bg: #0c1722;
+  --surface-1: #142434;
+  --surface-2: #192c3d;
+  --surface-3: #203748;
+  --text-primary: #f1f7f7;
+  --text-body: #d3e0e2;
+  --text-support: #adbec2;
+  --text-muted: #94aab0;
+  --text-accent: #75d4ce;
+  --text-link: #8ed8e3;
+  --border-subtle: #314955;
+  --control-bg: #101e2c;
+  --placeholder: #a1b5ba;
+  --badge-bg: #213c47;
+  --badge-text: #b8e7df;
+  --active-nav-bg: #193c49;
+  --active-nav-text: #f1fbfa;
+  --focus-ring: #69d1cb;
+  --shadow-card: 0 16px 38px #020a1160;
+}
+
+.app-shell[data-current-page] { --nav-page-accent: #59c8c4; }
+.app-shell .main-area { background: transparent; }
+.app-shell .topbar {
+  min-height: 62px;
+  height: 62px;
+  padding-inline: clamp(22px, 3.4vw, 48px);
+  color: var(--text-support);
+  background: color-mix(in srgb, var(--surface-1) 92%, transparent);
+  border-color: var(--border-subtle);
+  backdrop-filter: blur(12px);
+}
+.app-shell .breadcrumb { color: var(--text-support); font-size: 13px; }
+.app-shell .breadcrumb b { color: var(--text-primary); font-weight: 700; }
+.app-shell .content {
+  width: min(100%, 1600px);
+  padding: clamp(27px, 3.2vw, 44px) clamp(22px, 3.4vw, 48px) 56px;
+}
+.app-shell .welcome-row { align-items: flex-start; gap: 24px; margin-bottom: 31px; }
+.app-shell .welcome-row h1 {
+  max-width: 900px;
+  color: var(--text-primary);
+  font-size: clamp(36px, 3.6vw, 48px);
+  font-weight: 750;
+  letter-spacing: -1.8px;
+  line-height: 1.08;
+}
+.app-shell .welcome-row h1 em { color: var(--brand-accent-strong); font-style: normal; }
+.app-shell[data-theme="dark"] .welcome-row h1 em { color: #72d1cc; }
+.app-shell .welcome-row .intro { max-width: 720px; margin-top: 13px; color: var(--text-support); font-size: 16px; line-height: 1.65; }
+.app-shell .eyebrow,.app-shell .section-kicker { color: var(--text-accent); font-size: 11px; font-weight: 750; letter-spacing: .13em; }
+.app-shell .demo-chip { color: var(--badge-text); background: var(--badge-bg); border-color: var(--border-subtle); font-size: 11px; }
+.app-shell .panel-heading h2,.app-shell .map-sidebar-heading h2,.app-shell .block-summary-panel h2,
+.app-shell .detail-card h2,.app-shell .floor-list h2,.app-shell .assistant-page h3,
+.app-shell .welcome-journeys h2,.app-shell .discovery-trail h2 {
+  color: var(--text-primary);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -.35px;
+  line-height: 1.25;
+}
+.app-shell .map-sidebar-heading .section-kicker { font-size: 10px; }
+.app-shell .place-info b,.app-shell .facility-result h3,.app-shell .faculty-card h2 { color: var(--text-primary); font-size: 17px; font-weight: 700; line-height: 1.35; }
+.app-shell .place-info span,.app-shell .facility-result p,.app-shell .faculty-designation,.app-shell .faculty-specialization { color: var(--text-body); font-size: 14px; line-height: 1.55; }
+.app-shell .place-info span,.app-shell .faculty-specialization { color: var(--text-support); }
+.app-shell .content :is(button,a,select,input,textarea) { font-size: 14px; }
+.app-shell .content :is(.route-button,.secondary-action,.faculty-disabled-action,.facility-block-detail) { min-height: 42px; font-weight: 650; }
+.app-shell .content .route-button { color: #f5ffff; background: var(--brand-accent-strong); border-color: var(--brand-accent-strong); }
+.app-shell .content .route-button:hover { background: #075e68; }
+.app-shell[data-theme="dark"] .content .route-button { color: #082126; background: #79d4ce; border-color: #79d4ce; }
+.app-shell .nexus-sidebar .nav-item { height: 46px; min-height: 46px; font-size: 14px !important; }
+.app-shell .nexus-sidebar .nav-caption { font-size: 10px; }
+.app-shell .nexus-sidebar .campus-select b { font-size: 11px; }
+.app-shell .nexus-sidebar .campus-select small { font-size: 10px; }
+.app-shell .nexus-sidebar .brand-copy b { letter-spacing: 1.8px; }
+.app-shell .nexus-sidebar .sidebar-bottom { border-top-color: #304451; }
+.app-shell .nexus-sidebar .nav-item.active {
+  color: #f1fbfa;
+  border-color: #315c61;
+  background: linear-gradient(100deg, #1c414c, #192f41 82%);
+  box-shadow: inset 3px 0 #68cdc5;
+}
+.app-shell .nexus-sidebar .nav-item.active .nav-icon { color: #78d8d0; }
+.app-shell .nexus-sidebar .profile b { color: #e4edef; font-size: 13px; }
+.app-shell .nexus-sidebar .profile small { color: #a2b6ba; font-size: 11px; }
+.app-shell .map-sidebar-section,.app-shell .block-summary-panel,.app-shell .directory-results,
+.app-shell .detail-card,.app-shell .facility-result,.app-shell .faculty-card,
+.app-shell .assistant-page,.app-shell .welcome-journeys,.app-shell .discovery-trail,
+.app-shell .block-explorer,.app-shell .nearest-finder,.app-shell .illustrated-map-panel {
+  border-color: var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+.app-shell .map-sidebar-heading { margin-bottom: 13px; }
+.app-shell .map-sidebar-section { padding: 17px; }
+.app-shell .map-sidebar-section :is(p,small,label,.selected-place-meta,.building-description) { font-size: 13px; line-height: 1.55; }
+.app-shell .map-sidebar-section .route-fields .selects select { min-height: 41px; font-size: 14px; }
+.app-shell .map-sidebar-section .route-button,.app-shell .map-sidebar-section .clear-route { min-height: 41px; font-size: 13px; }
+.app-shell .map-sidebar-section .place-route-actions button { min-height: 38px; font-size: 12px; }
+.app-shell :is(.verified-badge,.faculty-department-chip,.demo-identity-tag,.facility-availability) { font-size: 11px; }
+.app-shell .faculty-card-actions small,.app-shell .facility-actions>small { color: var(--text-support); font-size: 12px; }
+.app-shell .empty,.app-shell .empty-state,.app-shell .small-empty { color: var(--text-support); font-size: 14px; }
+.app-shell .page-content { background: transparent; }
+.app-shell .page-content { --page-accent: var(--brand-accent-strong); }
+.app-shell :is(button,a,input,select,textarea):focus-visible { outline-color: var(--focus-ring); }
+.app-shell .page-enter-a,.app-shell .page-enter-b { animation-duration: 170ms; }
+
+@media (max-width: 900px) {
+  .app-shell .content { padding-inline: 22px; }
+  .app-shell .welcome-row { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 640px) {
+  .app-shell .content { padding: 24px 15px 38px; }
+  .app-shell .welcome-row h1 { font-size: clamp(32px, 8vw, 40px); letter-spacing: -1.2px; }
+  .app-shell .welcome-row .intro { font-size: 15px; }
+  .app-shell .topbar { padding-inline: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-shell *, .app-shell *::before, .app-shell *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,42 @@
+/* Directory-specific hierarchy: all colors resolve through the active semantic theme. */
+.directory-layout { gap: 22px; align-items: start; }
+.directory-tools { gap: 12px; margin-block: 4px 20px; }
+.directory-tools .search-box,.directory-tools .category-select { min-height: 46px; font-size: 15px; }
+.directory-tools .search-box input { min-height: 42px; font-size: 15px; }
+.directory-results,.directory-layout .detail-card { color: var(--text-body); background: var(--surface-1); border: 1px solid var(--border-subtle); border-radius: 13px; }
+.directory-results { padding: 16px 18px; }
+.directory-results .results-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 2px 0 12px; color: var(--text-support); font-size: 14px; line-height: 1.4; }
+.directory-results .place-card { min-height: 70px; gap: 13px; padding: 12px 8px; border-top: 1px solid var(--border-subtle); color: var(--text-body); }
+.directory-results .place-card .place-info { gap: 5px; }
+.directory-results .place-card .place-info b { color: var(--text-primary); font: 700 18px/1.35 Manrope,'DM Sans',sans-serif; }
+.directory-results .place-card .place-info span { color: var(--text-support); font-size: 15px; line-height: 1.45; }
+.directory-results .place-card .place-icon { width: 39px; height: 39px; }
+.directory-results .place-card .verified-badge { font-size: 12px; }
+.directory-results .place-card .place-arrow { width: 17px; height: 17px; }
+.directory-layout .detail-card { padding: 24px; }
+.directory-layout .detail-card h2 { margin: 13px 0 8px; color: var(--text-primary); font: 750 23px/1.3 Manrope,'DM Sans',sans-serif; }
+.directory-layout .detail-card p { color: var(--text-body); font-size: 16px; line-height: 1.6; }
+.directory-layout .detail-card dl { display: grid; grid-template-columns: minmax(86px,.7fr) 1.3fr; gap: 11px 14px; margin: 20px 0 0; padding-top: 17px; border-top: 1px solid var(--border-subtle); }
+.directory-layout .detail-card dt { color: var(--text-support); font-size: 14px; line-height: 1.45; }
+.directory-layout .detail-card dd { margin: 0; color: var(--text-body); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+.directory-layout .detail-card .verified-badge { font-size: 12px; }
+.directory-layout .detail-card .route-button { margin-top: 20px; font-size: var(--control-size); }
+.directory-layout .empty { color: var(--text-support); font-size: 16px; line-height: 1.55; }
+
+/* A/B animation names let page switches animate without keying/remounting the shared shell. */
+.page-content.page-enter-a { animation: nexus-page-enter-a 190ms ease-out both; }
+.page-content.page-enter-b { animation: nexus-page-enter-b 190ms ease-out both; }
+@keyframes nexus-page-enter-a { from { opacity: .72; transform: translate3d(0,5px,0); } to { opacity: 1; transform: translate3d(0,0,0); } }
+@keyframes nexus-page-enter-b { from { opacity: .72; transform: translate3d(0,5px,0); } to { opacity: 1; transform: translate3d(0,0,0); } }
+.directory-results .place-card,.directory-tools .category-select { transition: background-color .16s ease,border-color .16s ease,box-shadow .16s ease; }
+.directory-results .place-card:hover { background: var(--surface-2); }
+@media (prefers-reduced-motion: reduce) {
+  .page-content.page-enter-a,.page-content.page-enter-b { animation: none; }
+  .directory-results .place-card,.directory-tools .category-select { transition: none; }
+}
+@media (max-width: 760px) {
+  .directory-layout { gap: 14px; }
+  .directory-results { padding: 12px; }
+  .directory-layout .detail-card { padding: 18px; }
+  .directory-results .results-title { font-size: 13px; }
+}

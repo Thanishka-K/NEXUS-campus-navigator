@@ -1,0 +1,54 @@
+/* Let the site's 1000:700 aspect ratio determine width and height together. */
+.campus-map-shell.campus-map-shell,
+.workspace-grid .campus-map-shell,
+.illustrated-map-panel .campus-map-shell,
+.indoor-layout .campus-map-shell {
+  min-height: 0 !important;
+  width: 100%;
+  aspect-ratio: 1000 / 700;
+}
+
+.campus-map-svg g.map-building {
+  position: static;
+  display: inline;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  color: inherit;
+  box-shadow: none;
+}
+
+.map-world { transition: transform .48s cubic-bezier(.2,.7,.2,1); }
+.illustrative-greenery { pointer-events: none; }
+.illustrative-tree { pointer-events: none; }
+.illustrative-tree .tree-shadow { fill: #31413a; opacity: .17; }
+.illustrative-tree .tree-canopy-back { fill: #829f82; stroke: #6b896f; stroke-width: 1.3; }
+.illustrative-tree .tree-canopy { fill: #91ae8d; stroke: #6e9477; stroke-width: 1.4; }
+.illustrative-tree .tree-canopy-front { fill: #789c7c; stroke: #64866e; stroke-width: 1.2; }
+.illustrative-tree .tree-core { fill: #c5d6a8; opacity: .92; }
+.illustrative-tree.tone-1 .tree-canopy { fill: #a2b88b; stroke: #849c72; }
+.illustrative-tree.tone-1 .tree-canopy-front { fill: #84a378; stroke: #718f69; }
+.illustrative-tree.tone-2 .tree-canopy { fill: #829f91; stroke: #678779; }
+.illustrative-tree.tone-2 .tree-canopy-front { fill: #6f927f; stroke: #5f806e; }
+.campus-route { fill: none; stroke: #10a9c0; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: .88; }
+.route-flow-chevron path { fill: none; stroke: #f7ffff; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 1px 2px #073955aa); }
+.route-marker { pointer-events: none; }
+.route-marker.start circle { fill: #167f80; }
+.route-marker.destination circle { fill: #197dc0; }
+.route-steps { margin: 7px 0 0; padding: 7px 0 0 19px; border-top: 1px solid #e5eaf0; color: #56667b; font-size: 8px; line-height: 1.55; }
+.route-steps li + li { margin-top: 4px; }
+.assistant-navigate { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; border: 1px solid #d7e6ea; border-radius: 5px; padding: 5px 7px; background: white; color: #147e8b; font-size: 9px; font-weight: 700; }
+.selected-place-detail { margin: 0; color: #788799; font-size: 9px; line-height: 1.45; }
+.selected-place-meta { color: #168896; font-size: 7px; letter-spacing: .35px; text-transform: uppercase; }
+@media (prefers-reduced-motion: reduce) {
+  .map-world { transition: none; }
+  .route-flow-chevron animateMotion { display: none; }
+}
+
+@media (max-width: 620px) {
+  .campus-map-shell.campus-map-shell,
+  .workspace-grid .campus-map-shell,
+  .illustrated-map-panel .campus-map-shell,
+  .indoor-layout .campus-map-shell { min-height: 0 !important; }
+}
