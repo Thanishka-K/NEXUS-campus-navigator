@@ -4,24 +4,37 @@
 
 CMRIT NEXUS is a local-first campus discovery and navigation project. This initial release uses an explicitly labeled, replaceable demonstration dataset. Its schematic campus view is not a geographic survey or live positioning system.
 
-## Run the project after downloading the ZIP
+## Run after downloading the ZIP (Windows)
 
 1. Install [Node.js 20 or newer](https://nodejs.org/) (npm is included).
-2. Extract the downloaded ZIP.
-3. Open a terminal in the extracted project folder—the folder containing `package.json`.
-4. Install dependencies:
+2. Open the extracted folder in VS Code. Choose **Terminal → New Terminal**. Run commands from the `cmrit-campus-navigator` folder—the folder that contains `package.json`. If your terminal starts in its parent folder (for example, `javaathani`), first run:
 
-   ```sh
+   ```powershell
+   cd .\cmrit-campus-navigator
+   ```
+
+3. Install the project dependencies:
+
+   ```powershell
    npm install
    ```
 
-5. Start the app:
+4. Start the local website:
 
-   ```sh
+   ```powershell
    npm run dev
    ```
 
-6. Open the local URL printed in the terminal, usually `http://localhost:5173/`. Keep the terminal open while using the app; press **Ctrl+C** to stop it.
+5. Open the URL Vite prints in the terminal (usually `http://localhost:5173/`) in Chrome or another browser. VS Code displays the project files; it does not display or start the website by itself. Keep the terminal open while using the site; press **Ctrl+C** to stop it.
+
+No API key, database, or `.env` file is needed for the local demonstration app. If port 5173 is busy, use the alternate local URL printed by Vite.
+
+Optional checks:
+
+```powershell
+npm test
+npm run build
+```
 
 ## Implemented pages and behavior
 
